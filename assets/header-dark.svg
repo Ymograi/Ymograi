@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="t d">
+  <title id="t">Yash Mograi</title>
+  <desc id="d">Payoff diagram of a short straddle: profit peaks at the strike and turns to loss beyond each breakeven.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .name { font-size: 136px; font-weight: 700; letter-spacing: -5px; fill: #f0f6fc; }
+    .label { font-size: 24px; fill: #9198a1; }
+    .leg { fill: none; stroke-width: 6; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <path d="M580 300 820 60 1060 300Z" fill="#2dd4bf" fill-opacity=".14"/>
+  <path d="M580 300 500 380V300ZM1060 300 1140 380V300Z" fill="#fb923c" fill-opacity=".16"/>
+  <path d="M0 300H1200" stroke="#3d444d" stroke-width="2"/>
+  <path d="M820 84V300" stroke="#9198a1" stroke-width="2" stroke-dasharray="4 8"/>
+  <path class="leg" d="M820 60 580 300" stroke="#2dd4bf"/>
+  <path class="leg" d="M820 60 1060 300" stroke="#2dd4bf"/>
+  <path class="leg" d="M580 300 500 380" stroke="#fb923c"/>
+  <path class="leg" d="M1060 300 1140 380" stroke="#fb923c"/>
+  <text class="name" x="-6" y="128">Yash</text>
+  <text class="name" x="-6" y="258">Mograi</text>
+  <text class="label" x="820" y="36" text-anchor="middle">max profit</text>
+  <text class="label" x="820" y="336" text-anchor="middle">strike</text>
+</svg>
