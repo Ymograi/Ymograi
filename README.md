@@ -3,51 +3,46 @@
   <img src="assets/header-light.svg" width="100%" alt="Yash Mograi, beside the payoff diagram of a short straddle">
 </picture>
 
-### Engineering Lead | Python • Distributed Systems • Engineering Automation
+### Hi, I'm Yash, an engineering lead in Delhi NCR, India.
 
-I'm a hands-on engineering lead based in Delhi NCR, India. I build backend systems, distributed data pipelines and reliable web platforms, with a focus on making complex systems easier to operate, debug and evolve. I also build automated trading systems for Indian markets: mostly options, mostly Python.
+I build backend systems, distributed data pipelines and web platforms, and I care most about making complex systems easier to operate, debug and evolve. I also build automated trading systems for Indian markets: mostly options, mostly Python.
 
-My experience spans data engineering, full-stack development and technical leadership. I enjoy working across architecture, implementation, production troubleshooting and developer productivity.
+[Email](mailto:ymograi@gmail.com) · [LinkedIn](https://linkedin.com/in/yashmograi)
 
-## What I work on
+#### What I work on
 
-- **Distributed backend systems** — event-driven services, asynchronous workers, APIs, caching and fault-tolerant workflows.
-- **Production reliability** — end-to-end event instrumentation, observability, incident analysis, monitoring and resilient service design.
-- **AI-powered engineering automation** — scheduled browser-based QA workflows that combine visual, interactive and code-level checks using Claude Code and Playwright.
-- **Technical leadership** — collaborative system design, mentoring, code reviews, delivery planning and production releases.
+- **Distributed backends:** event-driven services, async workers, APIs, caching and fault-tolerant workflows
+- **Production reliability:** event instrumentation, observability, monitoring and incident analysis
+- **AI-powered QA:** scheduled browser checks, visual, interactive and code-level, with Claude Code and Playwright
+- **Technical leadership:** system design, mentoring, code reviews, delivery planning and releases
 
-## Personal engineering project
+#### Personal project: algorithmic trading platform
 
-### Algorithmic Trading Platform
+A long-running Python platform that takes live market ticks, turns them into candles, runs options strategies on them and places the orders. It's four Flask services and a scheduler on PostgreSQL, RabbitMQ and Docker. The code is private.
 
-A long-running personal Python project exploring real-time financial systems, automated strategy execution and historical simulation: the strategies, the broker connections, and the services that keep them running through market hours.
+<details>
+<summary><b>More about the platform</b></summary>
+<br>
 
-- **Services:** four Flask services and a scheduler, backed by PostgreSQL, RabbitMQ and Docker Compose.
-- **Broker APIs:** unified integrations with four brokerage APIs, including Zerodha Kite Connect, Dhan and Noren.
-- **Market data:** event-driven processing of live ticks into candles, with OHLCV aggregation across seven timeframes using NumPy.
-- **Strategies:** stateful execution, indicator signals with pandas and TA-Lib, restart recovery, order management and risk controls.
-- **Research:** historical backtesting, options-data ETL and reusable Python tooling.
-- **Dashboards:** Vue front ends.
+- **Broker APIs:** one interface over four brokerages, including Zerodha Kite Connect, Dhan and Noren
+- **Market data:** event-driven OHLCV aggregation across seven timeframes with NumPy
+- **Strategies:** stateful execution, indicator signals with pandas and TA-Lib, restart recovery, order management and risk controls
+- **Research:** historical backtesting and options-data ETL
+- **Dashboards:** Vue front ends
 
-I continue to evolve the platform through reliability improvements, automated testing and AI-assisted development. The code is private; the public repos here are mostly older projects and forks.
+</details>
 
-## Technology stack
+<details>
+<summary><b>Technology stack</b></summary>
+<br>
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, Go, TypeScript, JavaScript, SQL |
-| Backend | FastAPI, Flask, Celery, NestJS, REST APIs |
-| Data & messaging | PostgreSQL, Redis, RabbitMQ, Snowflake, NumPy, pandas, TA-Lib |
-| Frontend | Vue.js, Vite, server-side rendering |
-| Cloud & delivery | AWS, GCP, Docker, Kubernetes, GitHub Actions |
-| Automation & quality | Playwright, Claude Code, CI/CD, observability |
+- **Languages:** Python, Go, TypeScript, JavaScript, SQL
+- **Backend:** FastAPI, Flask, Celery, NestJS
+- **Data and messaging:** PostgreSQL, Redis, RabbitMQ, Snowflake, NumPy, pandas, TA-Lib
+- **Frontend:** Vue.js, Vite, server-side rendering
+- **Cloud and delivery:** AWS, GCP, Docker, Kubernetes, GitHub Actions
+- **Automation and quality:** Playwright, Claude Code
 
-## Engineering interests
+</details>
 
-System design · Event-driven architectures · Platform engineering · Developer productivity · AI-powered automation · Financial systems
-
-## Connect
-
-**Working on something similar?** Write to [ymograi@gmail.com](mailto:ymograi@gmail.com).
-
-[LinkedIn](https://linkedin.com/in/yashmograi) · [GitHub](https://github.com/Ymograi)
+**Working on something similar?** [Send me an email](mailto:ymograi@gmail.com).

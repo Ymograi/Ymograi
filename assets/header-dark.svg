@@ -4,7 +4,7 @@
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .name { font-size: 136px; font-weight: 700; letter-spacing: -5px; fill: #f0f6fc; }
-    .label { font-size: 24px; fill: #9198a1; }
+    .label { font-size: 34px; fill: #9198a1; }
     .leg { fill: none; stroke-width: 6; stroke-linejoin: round; stroke-linecap: round; }
   </style>
   <path d="M580 300 820 60 1060 300Z" fill="#2dd4bf" fill-opacity=".14"/>
@@ -18,5 +18,5 @@
   <text class="name" x="-6" y="128">Yash</text>
   <text class="name" x="-6" y="258">Mograi</text>
   <text class="label" x="820" y="36" text-anchor="middle">max profit</text>
-  <text class="label" x="820" y="336" text-anchor="middle">strike</text>
+  <text class="label" x="820" y="344" text-anchor="middle">strike</text>
 </svg>
